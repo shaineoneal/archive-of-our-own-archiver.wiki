@@ -364,6 +364,7 @@ The LoaderProvider component.
 <LoaderContext.Provider value={{ loader, setLoader }}>
    {children}
 </LoaderContext.Provider>
+```
 
 #### Defined in
 
@@ -412,6 +413,7 @@ The RefreshTokenProvider component.
 <RefreshTokenContext.Provider value={{ refreshToken, setRefreshToken }}>
     {children}
 </RefreshTokenContext.Provider>
+```
 
 #### Defined in
 
