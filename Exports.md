@@ -92,6 +92,7 @@ the LoginButton component
          Login
      </button>
 </div>
+```
 
 #### Defined in
 
